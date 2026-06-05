@@ -1,0 +1,52 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-size: 25px;
+}
+
+h1{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(4, 31, 185);
+    
+}
+
+
+
+.form-withdraw{
+    display: block;
+    box-sizing: border-box;
+    box-shadow: inset(#1d3dca,#f0f0, #5060a7 );
+    background-color:  #eef0f7;
+    width: 80%;
+    height: 70vh;
+    margin-left:10%;
+}
+
+input{ 
+    margin-left: 35%;
+    margin-top: 20px;
+    border: 1px solid #1d3dca;
+    border-radius: 10px 10px 10px 10px;
+    width: 30%;
+    padding: 15px;
+}
+
+.btn-withdraw{
+    width: 33%;
+    height: 8vh;
+    border: 1px solid #1d3dca;
+    border-radius: 10px 10px 10px 10px;
+    background-color: green;
+    color: white;
+    margin-left: 35%;
+    margin-top: 1%;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.btn-withdraw:hover{ 
+    background-color: #1d3dca;
+
+}
