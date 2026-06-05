@@ -1,0 +1,90 @@
+
+body{
+    background-color: rgba(128, 226, 210, 0.479);
+    margin: 0;
+    padding: 0;
+}
+
+
+.navbar{
+    background-color: #1e3a8a;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.brand-name{
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    position: relative;
+    margin-right: auto;
+}
+
+
+.nav-Link{
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  align-items: center;
+}
+
+
+.nav-Link:hover {
+  background-color: #2563eb;
+}
+
+
+/* the card of the all transaction */
+
+.trans-card{
+  display: flex;
+  box-sizing: border-box;
+  box-shadow: #1e3a8a;
+  background-color: white;
+  width: 100%;
+  height: 100px;
+}
+
+.trans-card  p{
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  text-align: center;
+  gap: 10px;
+  margin-left: 10%;
+  color: #1e3a8a;
+}
+
+.trans-title{
+  text-align: center;
+}
+
+/* the card of withdraws section */
+.with-card{
+  display: flex;
+  box-sizing: border-box;
+  box-shadow: #1e3a8a;
+  background-color: white;
+  width: 100%;
+  height: 100px;
+}
+
+.with-card  p{
+  font-size: 15px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  text-align: center;
+  gap: 10px;
+  margin-left: 10%;
+  color: #1e3a8a;
+}
+
+.with-title{
+  text-align: center;
+}
+
+
